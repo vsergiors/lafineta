@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Minecraft — La fineta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "animejs": "https://esm.sh/animejs@3.2.1/lib/anime.es.js"
+    }
+  }
+  </script>
+  <script type="module" src="./main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <a class="logo" href="index.html">La fineta</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <button class="theme-toggle" aria-label="Cambiar tema" aria-pressed="false">🌙</button>
+      <nav class="nav" data-nav>
+        <a href="tienda.html">Tienda</a>
+        <a class="active" href="minecraft.html">Minecraft</a>
+        <a href="discord.html">Discord</a>
+        <a href="equipo.html">Equipo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Servidor de Minecraft</h1>
+    <div class="server-card">
+      <div>
+        <p class="muted">IP (Java)</p>
+        <div class="ip-row">
+          <code id="server-ip">LaFinetaMC.aternos.me</code>
+          <button class="btn small" data-copy="#server-ip">Copiar</button>
+        </div>
+        <p class="muted">IP (Bedrock): LaFinetaMC.aternos.me · Puerto: 30549</p>
+        <p class="muted">Versión: 1.8 - 1.21.8</p>
+      </div>
+      <div class="status-box" id="mc-status-detail">Consultando estado...</div>
+    </div>
+
+    <section>
+      <h2>Normas básicas</h2>
+      <ul class="rules">
+        <li>Respeta a todos los jugadores.</li>
+        <li>Prohibido el uso de hacks o exploits.</li>
+        <li>Construye responsablemente y cuida el mundo.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> La fineta</p>
+    </div>
+  </footer>
+</body>
+</html>

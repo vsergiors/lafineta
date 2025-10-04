@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La fineta — Comunidad y servidor</title>
+  <meta name="description" content="La fineta — Comunidad de Discord y servidor de Minecraft. Eventos, tienda y equipo." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "animejs": "https://esm.sh/animejs@3.2.1/lib/anime.es.js"
+    }
+  }
+  </script>
+  <script type="module" src="./main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <a class="logo" href="index.html">La fineta</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <button class="theme-toggle" aria-label="Cambiar tema" aria-pressed="false">🌙</button>
+      <nav class="nav" data-nav>
+        <a href="tienda.html">Tienda</a>
+        <a href="minecraft.html">Minecraft</a>
+        <a href="discord.html">Discord</a>
+        <a href="equipo.html">Equipo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">Bienvenido a La fineta</h1>
+        <p class="hero-desc">Servidor de Discord y Minecraft donde jugamos y creamos.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="discord.html">Entrar al Discord</a>
+          <a class="btn" href="minecraft.html">Unirte al servidor</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="card">
+        <h3>Tienda</h3>
+        <p>Apoya el proyecto con rangos y cosméticos. Entregas rápidas y seguras.</p>
+        <a class="link" href="tienda.html">Ver tienda →</a>
+      </article>
+      <article class="card">
+        <h3>Equipo</h3>
+        <p>Conoce a los contribuidores que hacen posible La fineta.</p>
+        <a class="link" href="equipo.html">Ver equipo →</a>
+      </article>
+    </section>
+
+    <section class="status container">
+      <h2>Estado del servidor de Minecraft</h2>
+      <div class="status-box" id="mc-status">
+        Consultando estado...
+      </div>
+      <a class="btn small" href="minecraft.html">Más detalles</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> La fineta · Hecho con cariño por la comunidad</p>
+    </div>
+  </footer>
+</body>
+</html>

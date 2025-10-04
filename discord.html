@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discord — La fineta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "animejs": "https://esm.sh/animejs@3.2.1/lib/anime.es.js"
+    }
+  }
+  </script>
+  <script type="module" src="./main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <a class="logo" href="index.html">La fineta</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <button class="theme-toggle" aria-label="Cambiar tema" aria-pressed="false">🌙</button>
+      <nav class="nav" data-nav>
+        <a href="tienda.html">Tienda</a>
+        <a href="minecraft.html">Minecraft</a>
+        <a class="active" href="discord.html">Discord</a>
+        <a href="equipo.html">Equipo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Únete a nuestro Discord</h1>
+    <p class="muted">Eventos, anuncios y soporte de la comunidad.</p>
+
+    <div class="discord-cta">
+      <a class="btn primary" target="_blank" rel="noopener" href="https://discord.gg/la-fineta-941650879566721054">Unirme ahora</a>
+      <p class="small muted"></p>
+    </div>
+
+    <section>
+      <h2>Widget del servidor</h2>
+      <iframe title="Discord Widget" src="https://discord.com/widget?id=941650879566721054&theme=light" width="100%" height="350" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+      <p class="small muted"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> La fineta</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda — La fineta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "animejs": "https://esm.sh/animejs@3.2.1/lib/anime.es.js"
+    }
+  }
+  </script>
+  <script type="module" src="./main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <a class="logo" href="index.html">La fineta</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <button class="theme-toggle" aria-label="Cambiar tema" aria-pressed="false">🌙</button>
+      <nav class="nav" data-nav>
+        <a class="active" href="tienda.html">Tienda</a>
+        <a href="minecraft.html">Minecraft</a>
+        <a href="discord.html">Discord</a>
+        <a href="equipo.html">Equipo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Tienda</h1>
+    <p class="muted">Apoya el servidor adquiriendo rangos y artículos cosméticos. Pagos seguros.</p>
+
+    <section class="grid products">
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1605647533361-8f9653f1a9f7?w=800&q=80&auto=format&fit=crop" alt="Rango VIP" />
+        <h3>Rango VIP</h3>
+        <p>Comandos extra y cola prioritaria.</p>
+        <div class="price-row">
+          <span class="price">4,99 €</span>
+          <button class="btn small">Comprar</button>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1605901309584-818e25960a8b?w=800&q=80&auto=format&fit=crop" alt="Rango MVP" />
+        <h3>Rango MVP</h3>
+        <p>Incluye kits, partículas y cosméticos.</p>
+        <div class="price-row">
+          <span class="price">9,99 €</span>
+          <button class="btn small">Comprar</button>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1592621385612-4f48f1a3b36c?w=800&q=80&auto=format&fit=crop" alt="Llaves de cofres" />
+        <h3>Llaves de cofres</h3>
+        <p>Abre cofres especiales con recompensas únicas.</p>
+        <div class="price-row">
+          <span class="price">1,99 €</span>
+          <button class="btn small">Comprar</button>
+        </div>
+      </article>
+    </section>
+
+    <p class="muted small">Nota: Esta es una vista demostración. Integraremos pasarela de pago bajo demanda.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> La fineta</p>
+    </div>
+  </footer>
+</body>
+</html>
